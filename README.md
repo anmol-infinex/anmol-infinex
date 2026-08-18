@@ -1,8 +1,8 @@
 <!--
-╔══════════════════════════════════════════════════════════════════════════════════╗
+╔════════════════════════════════════════════════════════════════════════════╗
 ║       ANMOL RATHOD · PREMIUM CYBERPUNK GITHUB PROFILE README                   ║
 ║       AI Security · LLM Security · Cybersecurity · OSINT                       ║
-╚══════════════════════════════════════════════════════════════════════════════════╝
+╚════════════════════════════════════════════════════════════════════════════╝
 -->
 
 <!-- ══════════════════════ HERO BANNER ══════════════════════ -->
@@ -13,7 +13,7 @@
 <!-- ══════════════════════ ANIMATED TYPING ══════════════════════ -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Orbitron&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=800&lines=AI+Security+Analyst;LLM+Security+Researcher;Cybersecurity+Builder;Red+Teamer"
+    src="https://readme-typing-svg.demolab.com/?font=Orbitron&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=800&lines=AI+Security+Analyst;LLM+Security+Researcher;Cybersecurity+Specialist;OSINT+Researcher"
     alt="Typing SVG"
   />
 </p>
@@ -59,7 +59,8 @@
 
 <!-- ══════════════════════ TECH DASHBOARD ══════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%E2%9A%A1+%5B+TECH+DASHBOARD+%5D+%E2%9A%A1;TOOLS+%7C+STACKS+%7C+WEAPONS" alt="Tech Dashboard" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Tech+Arsenal"
+  />
 </p>
 
 <br />
@@ -205,25 +206,25 @@
 
 <!-- ══════════════════════ GITHUB TELEMETRY ══════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%F0%9F%93%8A+%5B+GITHUB+TELEMETRY+%5D+%F0%9F%93%8A" alt="GitHub Telemetry" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%F0%9F%93%8A+GitHub+Stats" />
 </p>
 
 <br />
 
-<!-- Stats Row -->
+<!-- GitHub Stats -->
 <p align="center">
   <img height="180"
-    src="https://github-readme-stats.vercel.app/api?username=anmol-infinex&show_icons=true&count_private=true&theme=tokyonight&bg_color=06070b&title_color=00f0ff&text_color=c9d1d9&icon_color=bd00ff&border_color=1a2233&border_radius=10&hide_border=false&include_all_commits=true"
+    src="https://github-readme-stats.vercel.app/api?username=anmol-infinex&show_icons=true&count_private=true&theme=tokyonight&bg_color=06070b&title_color=00f0ff&text_color=c9d1d9&icon_color=bd00ff&border_color=1a2233"
     alt="GitHub Stats" />
   &nbsp;&nbsp;
   <img height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anmol-infinex&layout=compact&theme=tokyonight&bg_color=06070b&title_color=00f0ff&text_color=c9d1d9&border_color=1a2233&border_radius=10&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anmol-infinex&layout=compact&theme=tokyonight&bg_color=06070b&title_color=00f0ff&text_color=c9d1d9&border_color=1a2233"
     alt="Top Languages" />
 </p>
 
 <!-- Streak -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anmol-infinex&theme=tokyonight&background=06070b&fire=00ff66&ring=00f0ff&border=1a2233&currStreakNum=00f0ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakLabel=00ff66&border_radius=10"
+  <img src="https://streak-stats.demolab.com?user=anmol-infinex&theme=tokyonight&background=06070b&fire=00ff66&ring=00f0ff&border=1a2233&currStreakNum=00f0ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9"
     alt="GitHub Streak" width="100%" />
 </p>
 
@@ -235,7 +236,7 @@
 
 <!-- Activity Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anmol-infinex&theme=react-dark&bg_color=06070b&color=00f0ff&line=bd00ff&point=00ff66&area=true&area_color=00f0ff&hide_border=false&border_color=1a2233&radius=10"
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anmol-infinex&theme=react-dark&bg_color=06070b&color=00f0ff&line=bd00ff&point=00ff66&area=true&area_color=00f0ff&hide_border=true"
     alt="Contribution Graph" width="100%" />
 </p>
 
@@ -245,16 +246,16 @@
 ## 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anmol-infinex/anmol-infinex/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anmol-infinex/anmol-infinex/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/anmol-infinex/anmol-infinex/output/github-contribution-grid-snake-dark.svg">
 </picture>
 
 </div>
 
 <!-- ══════════════════════ MISSION TIMELINE ══════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%F0%9F%8E%AF+%5B+TARGET+TIMELINE+%2F+MISSION+%5D+%F0%9F%8E%AF" alt="Mission Timeline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=4000&pause=2000&color=00F0FF&background=00000000&center=true&vCenter=true&width=700&lines=%F0%9F%8E%AF+Mission+Timeline" />
 </p>
 
 <br />
@@ -276,7 +277,8 @@
 
 <!-- ══════════════════════ FOOTER ══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20&height=120&section=footer&text=Securing%20the%20Future%20of%20AI&fontSize=22&fontColor=00f0ff&fontAlignY=70&animation=fadeIn&desc=Anmol%20Rathod%20%7C%20AI%20Security%20Analyst&descAlignY=88&descFontColor=8b949e&descSize=13" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20&height=120&section=footer&text=Securing%20the%20Future%20of%20AI&fontSize=22&fontColor=00f0ff"
+  />
 </p>
 
 <!-- ══ Hidden: Thanks for visiting my profile! Ctrl+U for source 👀 ══ -->
