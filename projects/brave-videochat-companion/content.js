@@ -173,17 +173,17 @@
     if (message?.type === "BVC_TOGGLE_PANEL") toggle();
   });
 
-  async function tick() {
+  function tick() {
     const playing = state.videos.some((video) => !video.paused && !video.ended);
     if (playing) {
       state.seconds += 5;
-      if (!state.countedSession) {
-        state.countedSession = true;
-        const current = await chrome.storage.local.get({ sessions: 0 });
-        await chrome.storage.local.set({ sessions: current.sessions + 1 });
-      }
-      const current = await chrome.storage.local.get({ sessionSeconds: 0 });
-      await chrome.storage.local.set({ sessionSeconds: current.sessionSeconds + 5 });
+      const newSession = !state.countedSession;
+      state.countedSession = true;
+      chrome.runtime.sendMessage({
+        type: "BVC_PLAYBACK_TICK",
+        seconds: 5,
+        newSession
+      }).catch(() => {});
     }
     updateStats();
   }
