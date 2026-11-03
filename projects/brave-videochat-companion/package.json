@@ -1,0 +1,9 @@
+{
+  "name": "brave-videochat-companion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-conscious Chromium Manifest V3 video controls.",
+  "scripts": {
+    "test": "node tests/manifest-check.mjs && node --check background.js && node --check content.js && node --check popup.js && node --check options.js"
+  }
+}

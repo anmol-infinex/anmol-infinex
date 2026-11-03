@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Brave Videochat Companion",
+  "version": "1.0.0",
+  "description": "Privacy-conscious video controls and local session statistics for sites you explicitly enable.",
+  "permissions": ["storage", "scripting", "tabs"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "Brave Videochat Companion",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-video-tools": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "Show or hide video controls on the current enabled tab"
+    }
+  }
+}

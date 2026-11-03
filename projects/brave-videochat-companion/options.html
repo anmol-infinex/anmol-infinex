@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Videochat Companion Settings</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin:0; background:#f3f3f3; color:#202124; font:14px/1.55 Inter,system-ui,sans-serif; }
+    main { width:min(760px,calc(100% - 32px)); margin:40px auto; }
+    h1 { font-size:25px; margin:0 0 6px; }
+    .lead { color:#666; margin:0 0 24px; }
+    section { background:white; border:1px solid #ddd; border-radius:12px; padding:20px; margin:14px 0; }
+    h2 { font-size:15px; margin:0 0 12px; }
+    label { display:block; font-weight:650; margin-bottom:7px; }
+    textarea { width:100%; min-height:90px; resize:vertical; border:1px solid #bbb; border-radius:8px; padding:10px; font:13px/1.4 ui-monospace,monospace; }
+    button { border:1px solid #222; border-radius:8px; padding:9px 13px; background:#222; color:#fff; font-weight:650; cursor:pointer; }
+    button.secondary { color:#222; background:white; border-color:#bbb; }
+    .muted { color:#666; font-size:12px; }
+    .metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    .metric { border:1px solid #e1e1e1; border-radius:9px; padding:13px; }
+    .metric strong { display:block; font-size:22px; }
+    #message { min-height:20px; color:#555; margin-top:8px; font-size:12px; }
+    a { color:#333; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Videochat Companion</h1>
+    <p class="lead">Settings, site exclusions and local session statistics.</p>
+    <section>
+      <h2>Local statistics</h2>
+      <div class="metrics">
+        <div class="metric"><strong id="sessions">—</strong><span class="muted">Sessions observed</span></div>
+        <div class="metric"><strong id="time">—</strong><span class="muted">Video playback time</span></div>
+      </div>
+      <p class="muted">Counters are stored in this browser profile. They are approximate and only count while at least one detected video is playing on an enabled page.</p>
+      <button class="secondary" id="reset">Reset statistics</button>
+    </section>
+    <section>
+      <h2>Sites where the companion is disabled</h2>
+      <label for="disabled">One hostname per line</label>
+      <textarea id="disabled" spellcheck="false" placeholder="example.com"></textarea>
+      <p class="muted">The extension will refuse to inject its controls on these hostnames. Removing an entry does not grant site permission; enable the site from the toolbar popup.</p>
+      <button id="save">Save site exclusions</button>
+      <div id="message" role="status"></div>
+    </section>
+    <section>
+      <h2>Privacy and limitations</h2>
+      <p class="muted">The extension does not collect peer IP addresses, infer another participant's location, bypass VPN/proxy protections, defeat website moderation, or automate skipping/identity filtering. Video controls apply only to the video element you select manually. Site permission is requested separately for each website you enable.</p>
+      <p class="muted">Keyboard shortcut: <strong>Alt + Shift + V</strong> toggles the panel on a page where the content script is already active. You can change it at <code>brave://extensions/shortcuts</code>.</p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
