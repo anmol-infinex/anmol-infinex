@@ -17,3 +17,17 @@ chrome.commands.onCommand.addListener(async (command) => {
     // The content script is not active on this tab; the shortcut never injects it.
   }
 });
+
+chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+  if (message?.type !== "BVC_PLAYBACK_TICK") return;
+  (async () => {
+    const increment = Math.max(0, Math.min(5, Number(message.seconds) || 0));
+    const current = await chrome.storage.local.get({ sessions: 0, sessionSeconds: 0 });
+    await chrome.storage.local.set({
+      sessions: current.sessions + (message.newSession ? 1 : 0),
+      sessionSeconds: current.sessionSeconds + increment
+    });
+    sendResponse({ ok: true });
+  })().catch((error) => sendResponse({ ok: false, error: error?.message || String(error) }));
+  return true;
+});
