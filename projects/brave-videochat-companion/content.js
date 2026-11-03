@@ -16,7 +16,7 @@
   host.id = "brave-videochat-companion-root";
   host.style.cssText = "all:initial;position:fixed;z-index:2147483647;right:16px;bottom:16px;";
   const shadow = host.attachShadow({ mode: "closed" });
-  shadow.innerHTML = \`
+  shadow.innerHTML = `
     <style>
       * { box-sizing: border-box; }
       .panel { width: 280px; overflow: hidden; border: 1px solid #bdbdbd; border-radius: 12px; background: #f6f6f6; color: #202124; box-shadow: 0 8px 30px #0003; font: 12px/1.45 system-ui, sans-serif; }
@@ -55,7 +55,7 @@
       </div>
     </div>
     <button class="launcher" id="restore">Video tools</button>
-  \`;
+  `;
 
   document.documentElement.appendChild(host);
   const panel = shadow.querySelector(".panel");
