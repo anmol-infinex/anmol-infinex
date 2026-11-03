@@ -1,0 +1,42 @@
+name: Brave Videochat Companion - validate and package
+
+on:
+  push:
+    branches: [main, "feat/**"]
+    paths:
+      - ".github/workflows/brave-videochat-companion.yml"
+      - "projects/brave-videochat-companion/**"
+  pull_request:
+    paths:
+      - ".github/workflows/brave-videochat-companion.yml"
+      - "projects/brave-videochat-companion/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/brave-videochat-companion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate manifest and JavaScript
+        run: npm test
+      - name: Package installable extension
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          zip -r "$GITHUB_WORKSPACE/dist/brave-videochat-companion.zip" \
+            manifest.json popup.html popup.js background.js content.js \
+            options.html options.js README.md LICENSE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brave-videochat-companion
+          path: dist/brave-videochat-companion.zip
+          if-no-files-found: error
+          retention-days: 30
