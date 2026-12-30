@@ -1,0 +1,15 @@
+[
+  {
+    "user_id": 123,
+    "email": "alex@example.org",
+    "headers": {
+      "Authorization": "synthetic"
+    },
+    "status": 401
+  },
+  {
+    "message": "retry alex@example.org Bearer synthetic",
+    "user_id": 123,
+    "status": 200
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "user_id": "[ID-0001]",
+      "email": "[ID-0002]",
+      "headers": {
+        "Authorization": "[REDACTED]"
+      },
+      "status": 401
+    },
+    {
+      "message": "retry [ID-0002] [CREDENTIAL]",
+      "user_id": "[ID-0001]",
+      "status": 200
+    }
+  ],
+  "counts": {
+    "identity": 4,
+    "secret": 1,
+    "bearer": 1
+  }
+}

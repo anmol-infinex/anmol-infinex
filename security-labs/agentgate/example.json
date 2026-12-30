@@ -1,0 +1,21 @@
+[
+  {
+    "tool": "ticket.read",
+    "ticket": "blue/17"
+  },
+  {
+    "tool": "ticket.read",
+    "ticket": "red/17"
+  },
+  {
+    "tool": "ticket.update",
+    "ticket": "blue/17",
+    "status": "closed"
+  },
+  {
+    "tool": "ticket.update",
+    "ticket": "blue/17",
+    "status": "closed",
+    "approved": "yes"
+  }
+]

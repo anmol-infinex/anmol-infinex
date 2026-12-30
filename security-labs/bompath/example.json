@@ -1,0 +1,59 @@
+{
+  "bom": {
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.5",
+    "version": 1,
+    "metadata": {
+      "component": {
+        "type": "application",
+        "name": "desk",
+        "bom-ref": "app"
+      }
+    },
+    "components": [
+      {
+        "name": "ui",
+        "type": "library",
+        "version": "1",
+        "bom-ref": "ui",
+        "purl": "pkg:npm/ui@1"
+      },
+      {
+        "name": "parse",
+        "type": "library",
+        "version": "1",
+        "bom-ref": "parse",
+        "purl": "pkg:npm/parse@1"
+      },
+      {
+        "name": "old",
+        "type": "library",
+        "version": "1",
+        "bom-ref": "old",
+        "purl": "pkg:npm/old@1"
+      }
+    ],
+    "dependencies": [
+      {
+        "ref": "app",
+        "dependsOn": [
+          "ui"
+        ]
+      },
+      {
+        "ref": "ui",
+        "dependsOn": [
+          "parse"
+        ]
+      },
+      {
+        "ref": "parse",
+        "dependsOn": []
+      }
+    ]
+  },
+  "advisories": {
+    "pkg:npm/parse@1": "DEMO-01",
+    "pkg:npm/old@1": "DEMO-02"
+  }
+}

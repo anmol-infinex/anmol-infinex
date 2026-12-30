@@ -1,0 +1,31 @@
+{
+  "actions": [
+    "s3:GetObject",
+    "s3:PutObject"
+  ],
+  "resources": [
+    "arn:aws:s3:::lab/public/a",
+    "arn:aws:s3:::lab/private/b"
+  ],
+  "before": {
+    "Statement": {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::lab/public/*"
+    }
+  },
+  "after": {
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::lab/*"
+      },
+      {
+        "Effect": "Deny",
+        "Action": "s3:*",
+        "Resource": "arn:aws:s3:::lab/private/*"
+      }
+    ]
+  }
+}

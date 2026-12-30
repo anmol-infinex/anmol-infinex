@@ -1,0 +1,27 @@
+[
+  {
+    "rule": "login_after_failures",
+    "user": "analyst",
+    "ip": "192.0.2.1",
+    "severity": "medium",
+    "evidence": [
+      "e0",
+      "e1",
+      "e2",
+      "e3"
+    ]
+  },
+  {
+    "rule": "subsequent_grant",
+    "user": "analyst",
+    "ip": "192.0.2.1",
+    "severity": "high",
+    "evidence": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4"
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "action": "s3:GetObject",
+    "resource": "arn:aws:s3:::lab/private/b",
+    "before": {
+      "decision": "implicit",
+      "allow_rows": [],
+      "deny_rows": []
+    },
+    "after": {
+      "decision": "deny",
+      "allow_rows": [
+        0
+      ],
+      "deny_rows": [
+        1
+      ]
+    },
+    "gained": false
+  },
+  {
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::lab/public/a",
+    "before": {
+      "decision": "implicit",
+      "allow_rows": [],
+      "deny_rows": []
+    },
+    "after": {
+      "decision": "allow",
+      "allow_rows": [
+        0
+      ],
+      "deny_rows": []
+    },
+    "gained": true
+  },
+  {
+    "action": "s3:PutObject",
+    "resource": "arn:aws:s3:::lab/private/b",
+    "before": {
+      "decision": "implicit",
+      "allow_rows": [],
+      "deny_rows": []
+    },
+    "after": {
+      "decision": "deny",
+      "allow_rows": [
+        0
+      ],
+      "deny_rows": [
+        1
+      ]
+    },
+    "gained": false
+  }
+]

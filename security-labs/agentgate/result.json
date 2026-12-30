@@ -1,0 +1,6 @@
+[
+  "allow:read",
+  "deny:scope",
+  "hold:approval",
+  "deny:schema"
+]

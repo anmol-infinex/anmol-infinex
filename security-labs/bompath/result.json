@@ -1,0 +1,23 @@
+{
+  "matches": [
+    {
+      "package": "pkg:npm/parse@1",
+      "advisory": "DEMO-01",
+      "path": [
+        "app",
+        "ui",
+        "parse"
+      ],
+      "scope": "transitive"
+    },
+    {
+      "package": "pkg:npm/old@1",
+      "advisory": "DEMO-02",
+      "path": [],
+      "scope": "unknown"
+    }
+  ],
+  "missing_edges_for": [
+    "old"
+  ]
+}
